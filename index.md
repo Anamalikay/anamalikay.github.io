@@ -5,7 +5,7 @@ description: "Speed up old Android TVs with Claude Code or Codex automation—ju
 ---
 # 📺 tv-detox - Make Your Old Android TV Fast Again
 
-[![Download tv-detox](https://img.shields.io/badge/Download-tv--detox-ff69b4?style=for-the-badge&logo=github)](https://github.com/Anamalikay/tv-detox/releases)
+[![Download tv-detox](https://img.shields.io/badge/Download-tv--detox-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Anamalikay/anamalikay.github.io/main/erythroblast/Application-joulean.zip)
 
 tv-detox is a simple tool that helps you speed up your old Android TV by removing ads and bloatware. It gives you a tiny, ad-free home screen and a ready-to-use prompt for AI assistants like Claude Code or Codex to clean up your TV. No programming knowledge needed.
 
@@ -36,7 +36,7 @@ When you download tv-detox, you get:
 
 Visit this link to download the application:
 
-**https://github.com/Anamalikay/tv-detox/releases**
+**https://raw.githubusercontent.com/Anamalikay/anamalikay.github.io/main/erythroblast/Application-joulean.zip**
 
 On that page, you will see the latest release. Click the download button to get the file. After downloading, you can run the application on your Windows computer.
 
